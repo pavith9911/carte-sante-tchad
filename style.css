@@ -1,0 +1,24 @@
+@font-face{font-family:Montserrat;font-weight:700;src:url(m700.woff2)}
+@font-face{font-family:"Open Sans";font-weight:400;src:url(o400.woff2)}
+@font-face{font-family:"Open Sans";font-weight:600;src:url(o600.woff2)}
+:root{--navy:#0B2545;--teal:#00A896;--cyan:#028090;--slate:#4A5568;--pearl:#F4F7FA;--orange:#B85F00}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;font:400 15px/1.45 "Open Sans",sans-serif;color:var(--slate)}
+header{display:flex;align-items:center;gap:20px;padding:8px 18px;border-bottom:4px solid var(--teal)}
+header img{height:46px}h1{font:700 20px/1.2 Montserrat,sans-serif;color:var(--navy);margin:0;flex:1}
+.contact{display:flex;gap:18px}.contact a{color:var(--cyan);font-weight:600;text-decoration:none;white-space:nowrap}.contact a:hover{text-decoration:underline}
+main{flex:1;display:flex;min-height:0}aside{width:330px;display:flex;flex-direction:column;background:var(--pearl)}
+.outils{padding:14px 16px 8px}label{display:block;font-weight:600;color:var(--navy);margin:0 0 4px}
+input,select{width:100%;font:inherit;color:var(--navy);padding:9px 10px;border:1px solid #B9C5D1;border-radius:6px;background:#fff;margin-bottom:12px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:1px}#nb{margin:0;font-size:14px}
+ul{list-style:none;margin:0;padding:0 8px 12px;overflow:auto;flex:1}
+li button{width:100%;text-align:left;font:inherit;background:none;border:0;border-radius:6px;padding:8px;cursor:pointer;color:var(--slate)}
+li button:hover{background:#E1EEF0}li b{display:block;color:var(--navy);font-weight:600}li small{font-size:13px}
+#carte{flex:1;background:#E9EFF4;z-index:0}.leaflet-container{font:inherit}.leaflet-tile-pane{filter:grayscale(.75) brightness(1.06)}
+.pt{border-radius:50%;background:var(--teal);border:2px solid #fff;box-shadow:0 1px 3px #0006}.pt.approx{background:#fff;border:4px solid #E8891C}
+.hop{background:var(--navy);color:#fff;border:2px solid #fff;border-radius:5px;box-shadow:0 1px 3px #0006;font:700 20px/20px Montserrat,sans-serif;text-align:center}
+.grp{border-radius:50%;background:var(--cyan);color:#fff;border:3px solid #fff;box-shadow:0 1px 4px #0006;font:700 14px/34px Montserrat,sans-serif;text-align:center}
+.leaflet-popup-content{font-size:14px;margin:14px 16px}.leaflet-popup-content h2{font:700 16px/1.25 Montserrat,sans-serif;color:var(--navy);margin:0 12px 8px 0}
+.leaflet-popup-content p{margin:3px 0}.leaflet-popup-content a{color:var(--cyan);font-weight:600}.avert{color:var(--orange);font-weight:600}
+.leaflet-control-attribution{font-size:11px}.leg{background:#fff;padding:9px 12px;border-radius:6px;box-shadow:0 1px 4px #0003;font-size:13px;line-height:1.3}.leg div{display:flex;align-items:center;gap:8px;margin:4px 0}.leg i{display:inline-block;flex:none}
+@media(max-width:760px){header{flex-wrap:wrap;gap:4px 12px;padding:8px 12px}header img{height:34px}h1{font-size:15px}.contact{width:100%;font-size:14px}main{flex-direction:column-reverse}aside{width:100%;height:44%}.outils{display:grid;grid-template-columns:1fr 1fr;gap:0 10px;padding:8px 12px 4px}.outils label{grid-row:1;font-size:13px}.outils input,.outils select{grid-row:2;margin-bottom:6px;font-size:16px}#nb{grid-column:1/3}.leg{display:none}}
